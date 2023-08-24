@@ -9,6 +9,8 @@ This is my second run of fully designing an 8 bit computer "from scratch".
 Homemade cookies are always better than those you buy on the market (even if only subjectively), right?<br />
 It's a very satisfying way to understand computing better, even if it might not be the fastest one.<br />
 My ultimate goal is a real TTL-version of that computer, that could send e-mails!
+A CPU made of multiple chips and possibly multiple circuit boards is often called a "mini computer" instead of "micro computer".
+It's also commonly described as a "microcoded discrete logic" circuit instead of a CPU, but I'll refer to it as a CPU.
 
 ### Where is version 1?
 I made so many changes while designing the first version that I eventually dropped it.<br />
