@@ -2,20 +2,20 @@
 # HBC-2 Wiki
 
 ## Introduction
-Welcome to the HBC-2 development wiki!
+Welcome to the HBC-2 development wiki!<br />
 This is my second run of fully designing an 8 bit computer "from scratch".
 
 ### Even my fridge has a more powerful CPU, why do that?
-Homemade cookies are always better than those you buy on the market (even if only subjectively), right?
-It's a very satisfying way to understand computing better, even if it might not be the fastest one.
+Homemade cookies are always better than those you buy on the market (even if only subjectively), right?<br />
+It's a very satisfying way to understand computing better, even if it might not be the fastest one.<br />
 My ultimate goal is a real TTL-version of that computer, that could send e-mails!
 
 ### Where is version 1?
-I made so many changes while designing the first version that I eventually dropped it.
+I made so many changes while designing the first version that I eventually dropped it.<br />
 And that's the amazing thing with reinventing the wheel: you understand by trial and error why things are a certain way.
 
 ## Development
-You can follow the development on my Trello board here:
+You can follow the development on my Trello board here:<br />
 [https://trello.com/b/rYBUsK97/hbc-2-dev](https://trello.com/b/rYBUsK97/hbc-2-dev)
 
 ## Youtube
