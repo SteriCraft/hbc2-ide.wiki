@@ -7,7 +7,7 @@ Color palette: 16 colors (see below)<br />
 
 ## Display modes
 ### Colored text mode
-The colored text mode can show 95 ascii characters with a given foreground and background color, each chosen in a fixe 16-color palette.<br />
+The colored text mode can show 95 ascii characters with a given foreground and background color, each chosen in a fixed 16 colors palette.<br />
 
 42 columns * 24 rows (252 * 192 pixels)<br />
 6 * 8 pixels characters<br />
@@ -17,15 +17,14 @@ The first byte represents the colors used for foreground (least significant bits
 The second byte represents the ascii character.
 
 Only characters from value 0x32 to 0x126 are represented, this Ascii table shows why:
+![alt text](https://github.com/SteriCraft/hbc2-ide/blob/main/Documentation/Screen/ASCII%20table.png)
 
+### Pixel mode
+Draws the whole screen pixel by pixel. Each pixel can be chosen in a fixed 16 colors palette.<br />
 
-- Color text mode
-  |- 42 by 24 characters screen (252 * 192 pixels)
-  |- 6*8 px characters
-  |- 2 bytes per character (2,016 bytes, ~2kB)
-  |- First byte: 4 bits for background color (MSB), 4 bits for character color (LSB)
-  |- Second byte: ASCII code
-  |- 16 colors palette
+256 * 192 pixels<br />
+4 bits per pixel (16 colors)<br />
+24,576 bytes (2 pixels per byte)<br />
 
 ## Physical implementation
 During development, I have decided to implement a simple monitor display for the emulator.<br />
